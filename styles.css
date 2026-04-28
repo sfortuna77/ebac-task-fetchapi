@@ -1,0 +1,102 @@
+:root {
+    --slate-900: #0f172a;
+    --indigo-600: #4f46e5;
+    --border-color: #e2e8f0;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --focus-ring: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: var(--slate-900);
+    background: #f8fafc;
+    line-height: 1.5;
+    width:800px;
+    height: 400px;
+}
+
+.user-registration {
+    max-width: 90%;
+    width: 100%;
+    padding: 2rem;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.user-registration__title {
+    margin: 0 0 2rem 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.user-registration__field {
+    margin-bottom: 1.5rem;
+}
+
+.user-registration__label {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+.user-registration__input {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 0.85em;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-registration__input:focus {
+    outline: none;
+    border-color: var(--indigo-600);
+    box-shadow: var(--focus-ring);
+}
+
+.user-registration__button {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--indigo-600);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.user-registration__button:hover {
+    background: #4338ca;
+}
+
+.user-registration__button:focus {
+    outline: none;
+    box-shadow: var(--focus-ring);
+}
+
+@media (max-width: 600px) {
+    .user-registration {
+        max-width: 95%;
+        padding: 1.5rem;
+    }
+    .user-registration__title {
+        font-size: 1.25rem;
+    }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="user-registration">
+        <form class="user-registration__form" novalidate>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="nome">Nome</label>
+                <input class="user-registration__input" type="text" id="nome" name="nome" required>
+            </div>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="email">Email</label>
+                <input class="user-registration__input" type="email" id="email" name="email" required>
+            </div>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="cep">CEP</label>
+                <input class="user-registration__input" type="text" id="cep" name="cep" required>
+            </div>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="logradouro">Logradouro</label>
+                <input class="user-registration__input" type="text" id="logradouro" name="logradouro" required>
+            </div>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="bairro">Bairro</label>
+                <input class="user-registration__input" type="text" id="bairro" name="bairro" required>
+            </div>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="cidade">Cidade</label>
+                <input class="user-registration__input" type="text" id="cidade" name="cidade" required>
+            </div>
+            <div class="user-registration__field">
+                <label class="user-registration__label" for="estado">Estado</label>
+                <input class="user-registration__input" type="text" id="estado" name="estado" required>
+            </div>
+            <button class="user-registration__submit" type="submit">Cadastrar</button>
+        </form>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>
